@@ -11,4 +11,4 @@
 5. sudo systemctl start docker
 
 ### To test
-sudo docker run hello-world # to test
+sudo docker run hello-world
