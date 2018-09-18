@@ -6,6 +6,9 @@
 
 3. sudo yum install -y http://mirror.centos.org/centos/7/extras/x86_64/Packages/container-selinux-2.55-1.el7.noarch.rpm
 
-4. sudo systemctl start docker
+4. sudo yum install docker-ce
 
-5. sudo docker run hello-world
+5. sudo systemctl start docker
+
+### To test
+sudo docker run hello-world # to test
