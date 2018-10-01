@@ -1,5 +1,3 @@
-## Steps to Install Docker on RHEL 7.5
-
 1. sudo yum update -y
 
 2. sudo yum install -y yum-utils device-mapper-persistent-data lvm2
