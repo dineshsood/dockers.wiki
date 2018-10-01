@@ -1,5 +1,3 @@
-# Steps to Install Docker on AWS AMI
-
 1. sudo yum update -y
 
 2. sudo yum install -y docker
