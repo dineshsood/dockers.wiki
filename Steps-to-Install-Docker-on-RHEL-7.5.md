@@ -8,7 +8,9 @@
 
 5. sudo yum install docker-ce
 
-6. sudo systemctl start docker
+6. sudo usermod -a -G docker ec2-user
+
+7. sudo systemctl start docker
 
 ### To test
 sudo docker run hello-world
